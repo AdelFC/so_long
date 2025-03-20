@@ -6,7 +6,13 @@
 /*   By: afodil-c <afodil-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/18 09:50:04 by afodil-c          #+#    #+#             */
-/*   Updated: 2025/03/18 09:50:15 by afodil-c         ###   ########.fr       */
+/*   Updated: 2025/03/18 14:53:52 by afodil-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "so_long.h"
+
+Ouvre le fichier .ber
+lire le contenu
+check longueur hauteur
 
