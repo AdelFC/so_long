@@ -6,7 +6,7 @@
 /*   By: afodil-c <afodil-c@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/20 13:19:56 by afodil-c          #+#    #+#             */
-/*   Updated: 2025/03/29 18:01:09 by afodil-c         ###   ########.fr       */
+/*   Updated: 2025/04/02 20:58:42 by afodil-c         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,8 @@
 
 int	close_game(t_data *data)
 {
-	if (data->win)
-		mlx_destroy_window(data->mlx, data->win);
-	if (data->mlx)
-		free(data->mlx);
 	free_game(data);
-	destroy_textures(data);
+	exit(EXIT_SUCCESS);
 	return (SUCCESS);
 }
 
@@ -27,6 +23,8 @@ void	render_tile(t_data *data, int i, int j)
 {
 	void	*img;
 
+	if (!data || !data->map || !data->map[i])
+		return ;
 	mlx_put_image_to_window(data->mlx, data->win, data->floor.img, j * 64, i
 		* 64);
 	img = NULL;
