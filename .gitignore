@@ -1,0 +1,8 @@
+# Build output
+so_long
+obj/
+*.o
+*.a
+
+# MiniLibX generated files
+lib/mlx/test/mlx-test
