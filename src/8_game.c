@@ -20,7 +20,10 @@ void	start_game(t_data *data)
 		exit(EXIT_FAILURE);
 	}
 	if (init_graphics(data) == ERROR)
+	{
+		free_map(data->map);
 		exit(EXIT_FAILURE);
+	}
 	if (load_textures(data) == ERROR)
 	{
 		free_game(data);
